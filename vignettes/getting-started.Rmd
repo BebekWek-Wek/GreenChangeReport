@@ -1,0 +1,48 @@
+---
+title: "Getting Started with GreenChangeReport"
+author: "Nama Anda"
+date: "`r Sys.Date()`"
+output: rmarkdown::html_vignette
+vignette: >
+  %\VignetteIndexEntry{Getting Started with GreenChangeReport}
+  %\VignetteEngine{knitr::rmarkdown}
+  %\VignetteEncoding{UTF-8}
+---
+
+```{r, include = FALSE}
+knitr::opts_chunk$set(
+  collapse = TRUE,
+  comment = "#>"
+)
+```
+# Introduction
+GreenChangeReport is an R package designed to support station operators in managing electric vehicle charging stations. This package streamlines the monitoring process and automates the logging of energy consumption.
+
+# Loading the Package
+```{r}
+library(GreenChangeReport)
+```
+
+# Monitoring Stations
+```{r}
+# Display all stations
+lihat_stasiun()
+
+# Check specific station status
+cek_status("ST-SLM")
+```
+
+# Managing Energy Usage
+```{r}
+# Log energy consumption
+input_penggunaan("ST-SLM", 150)
+```
+
+# Operational Analysis
+```{r}
+# Perform a quick operational summary
+ringkasan_energi("ST-SLM", 150)
+```
+
+# Conclusion
+GreenChangeReport provides a streamlined workflow for station operators. By automating status monitoring and energy logging, this package helps maintain efficient station operations.

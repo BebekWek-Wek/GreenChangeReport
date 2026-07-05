@@ -1,0 +1,61 @@
+---
+output: github_document
+---
+
+<!-- README.md is generated from README.Rmd. Please edit that file -->
+
+# GreenChangeReport
+
+<!-- badges: start -->
+<!-- badges: end -->
+
+## Overview
+
+**GreenChangeReport** is an R package developed to assist operators in managing energy charging stations. The package provides a collection of functions that allow operators to monitor charging station availability in real-time and manage energy consumption logging efficiently.
+
+This package was developed to ensure transparency in station operations, enabling operators to track station status and perform energy usage audits quickly and accurately.
+
+---
+
+## Features
+
+GreenChangeReport currently provides the following features:
+
+- **Monitoring:** Displays a list of stations along with their current operational status (Active/Maintenance).
+- **Status Check:** Monitors the current status of specific stations based on their ID.
+- **Energy Input:** Logs energy consumption transactions into the operational system.
+- **Operational Summary:** Provides quick analysis of total energy consumption and station load status.
+
+---
+
+## Installation
+
+The development version of **GreenChangeReport** can be installed from GitHub.
+
+```r
+# Install devtools if necessary
+install.packages("devtools")
+
+# Install GreenChangeReport
+devtools::install_github("BebekWek-Wek/GreenChangeReport")
+```
+
+```r
+library(GreenChangeReport)
+
+# Monitoring Stations
+lihat_stasiun()
+cek_status("ST-SLM")
+
+# Managing Energy Usage
+input_penggunaan("ST-SLM", 150)
+ringkasan_energi("ST-SLM", 150)
+```
+## Authors
+
+**Muhammad Hasbi Ash Shiddiqy**  
+Department of Statistics
+
+## License
+
+This project is licensed under the MIT License.

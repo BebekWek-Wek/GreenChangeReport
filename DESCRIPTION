@@ -1,0 +1,19 @@
+Package: GreenChangeReport
+Title: Sistem Pelaporan Otomatis untuk Operasional Stasiun EV
+Version: 0.0.0.9000
+Authors@R: 
+    person("Muhammad Hasbi", "Ash Shiddiqy", , "24611019@students.uii.ac.id", role = c("aut", "cre"))
+Description: GreenChargeReport adalah sistem pelaporan berbasis R yang dirancang 
+ untuk mengotomatisasi penyusunan laporan operasional bulanan pada PT Green 
+ Charge Indonesia. Package ini mengintegrasikan fungsi analisis data, prediksi 
+ kebutuhan energi, dan pembuatan dokumen (PDF/HTML) secara dinamis.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
